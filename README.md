@@ -1,4 +1,4 @@
-# UnQue 2.0 - College Appointment System (AWS deployment)
+# UnQue 2.0 - Student-Professor Appointment Booking System (AWS deployment)
 
 Node.js/Express backend that lets students book appointments with professors.
 Professors publish free time slots, update or cancel them, and students
